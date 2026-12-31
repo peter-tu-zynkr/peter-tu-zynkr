@@ -15,17 +15,14 @@ Based in Amsterdam · originally from Taiwan
 ### [Zynkr](https://www.zynkr.ai) — AI Skills Marketplace
 Browsable directory of 90+ Claude skills for course students. Stack: Next.js + Supabase + Vercel.
 
+### [Zynkr CRM](https://zynkr.ai/crm)
+The AI CRM for solopreneurs and small teams. It keeps contacts, companies, deals and quotes in one place, then uses AI to research prospects, draft outreach and suggest the next move. You decide what gets sent.
+
+### [Zynkr Atlas](https://atlas.zynkr.ai)
+The home for a team's know-how: skills, workflows and SOPs, versioned, reviewed and linked to each other, so people and AI agents work from the same approved version.
+
 ### [zynkr-ai-skills](https://github.com/peter-tu-zynkr/zynkr-ai-skills)
 The public shelf of Zynkr's Claude skills. Install any of them with `npx skills add https://github.com/peter-tu-zynkr/zynkr-ai-skills --skill <name>`.
-
-### [writing-agent](https://github.com/peter-tu-zynkr/writing-agent)
-A 7-agent Claude Code pipeline that takes an article from idea → draft → edit → titles → CTA. Powers Zynkr's content team.
-
-### [writing-style-rules](https://github.com/peter-tu-zynkr/writing-style-rules)
-Forbidden-phrase database (AI-sounding Chinese clichés) plus a FastAPI/React app to manage them. Used by writing-agent's editor pass.
-
-### [process-livestream](https://github.com/peter-tu-zynkr/process-livestream)
-Claude skill that turns livestream recordings into searchable knowledge — transcripts, summaries, agent-driven extraction.
 
 ### [Learn-Claude](https://github.com/peter-tu-zynkr/Learn-Claude)
 The notes I keep as I learn: Claude Code, MCP, Git, Supabase, Vercel, and the rest of the modern stack. Useful if you're a non-engineer figuring it out alongside me.
@@ -37,7 +34,10 @@ The notes I keep as I learn: Claude Code, MCP, Git, Supabase, Vercel, and the re
 <p align="left">
   <a href="https://claude.com/claude-code" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" title="Claude Code" width="36" height="36" /></a>&nbsp;
   <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nextdotjs/000000" alt="Next.js" title="Next.js" width="36" height="36" /></a>&nbsp;
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" title="React" width="36" height="36" /></a>&nbsp;
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36" /></a>&nbsp;
   <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="Supabase" title="Supabase" width="36" height="36" /></a>&nbsp;
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a>&nbsp;
   <a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/vercel/000000" alt="Vercel" title="Vercel" width="36" height="36" /></a>&nbsp;
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" width="36" height="36" /></a>&nbsp;
   <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5" title="HTML5" width="36" height="36" /></a>&nbsp;
@@ -49,20 +49,18 @@ The notes I keep as I learn: Claude Code, MCP, Git, Supabase, Vercel, and the re
 
 ### Code distribution across my active repos
 
-<p align="left">
-</p>
-
-| Slice | % | What it covers |
+| Language | % | What it covers |
 |---|---|---|
-| **TypeScript** | 57.3% | Next.js apps (`zynkr-accounting`, `zynkr-crm`, `zynkr-cms`) + skill ingest scripts |
-| **HTML** | 27.8% | Static marketing site & marketplace pages (`zynkr-website`) |
-| **CSS** | 6.1% | Component styles for website + Next.js apps |
-| **JavaScript** | 5.8% | Vendored website scripts + `zynkr-skill-idea` |
-| **Python** | 1.9% | Skill ingestion pipeline (`zynkr-skill-builder`) |
-| **PLpgSQL** | 0.8% | Supabase migrations (`zynkr-accounting`, `zynkr-cms`) |
-| **Shell** | 0.2% | Build/deploy/utility scripts (`zynkr-skill-builder`) |
+| **TypeScript** | 61.7% | The Next.js apps (CRM, Atlas, CMS, course platform, internal tools) and skill tooling |
+| **PLpgSQL** | 13.9% | Supabase migrations and database functions, mostly for Atlas and the CRM |
+| **Python** | 10.5% | Skills and the scripts behind them |
+| **JavaScript** | 6.4% | Build and check scripts, plus the marketing site |
+| **HTML** | 5.7% | Marketing site and marketplace pages |
+| **Shell** | 1.0% | Build, check and deploy scripts |
+| **CSS** | 0.4% | Site and app styles |
+| **Other** | 0.3% | Templates |
 
-TypeScript now leads — the Next.js apps (`zynkr-accounting`, `zynkr-crm`, `zynkr-cms`) outgrew the static marketing site. HTML is still a strong second. Python, PLpgSQL, and Shell are the glue. Orange marks the smallest slice — the single decision dot the brand reserves.
+GitHub's language count across 8 repos, December 2026. TypeScript still leads. SQL is now second, because much of the logic in Atlas and the CRM lives in the database.
 
 ---
 
